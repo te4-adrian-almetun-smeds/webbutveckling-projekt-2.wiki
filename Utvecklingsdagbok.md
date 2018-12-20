@@ -2,12 +2,24 @@
 ## This wiki will be written in Swedish.
 
 ***
+### 20/12-2018
+Fram tills idag har jag skapat grundstrukturen för hemsidan och fokuserat på att få JavaScript delarna att fungera. Jag använder JavaScriptet för att få en sidmeny att visas/döljas, för att få en nedräkning till Hjulafton. Jag har även användt JavaScript till att skapa julkalendern genom att använda mig av metoden appendChild för att skapa unika html element. 
+Sedan använder jag mig av Embedded Ruby för att medhjälp av Stasis rendera en färdig sida. Detta med hjälp av Ruby kod och arrays för att underlätta implementeringen av nytt inehåll på sidan.
+
+#### Nästa gång
+* Färdigställ js för första sidan. Dvs Få kalenderns inehåll att dyka upp när man klickar på den specifika lådan.
+* Försköna stylingen på främst hem sidan. Där det ska bli en mer gemensam och jul lik känsla.
+#### Vad gick fel / problem jag stött på
+* Att förstå hur Embedded Ruby implementeras på ett effektivt sätt.
+* JavaScript som körs på flera sidor vilket generar felmeddelanden.
+
+***
 
 ### 06/12-2018
 
 Idag har jag skapat en grund skiss i XD och lekt runt med SASS.
 För att se skissen och XD filen kolla i misc mappen.
-### Nästa gång
+#### Nästa gång
 * Färdigställa XD skissen och ev börja skriva grunden i html och SASS/CSS.
 
 ***
