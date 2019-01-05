@@ -1,8 +1,23 @@
 # Welcome to the webbutveckling-projekt-2 wiki!
 ## This wiki will be written in Swedish.
+***
+### 05/01-2019
 
+Fram till och med idag har jag förfinat inehållet med fokus på stil och funktion. Dvs jag har gjort en enhetlig stil som ska gå igenom hela webbplatsen. Stilen inehåller mycker blått för att gå bra ihop med bakgrunden. Sedan har vi en hög kontrast med rött och gult för att få specifika element att sticka ut ur mängden. Sedan har jag lagt till animationer på "felmeddelanden" som gör att man får mer visuell feedback när man försöker göra något man inte kan/ska göra.
+Jag har även skapat en loga som ska pryda hemsidan. Och fyllt på med inehåll till fakta sidan och kalendern. Bla med bilder.
+
+### Nästa gång
+* Fyll på med faktiskt inehåll på sidan inkl bilder som är optimerade.
+* Optimering för tablet.
+#### Vad gick fel / problem jag stött på
+* Sass syntax har gett felmeddelanden vid rendering. 
+* Animering som inte fungerat helt korrekt i Samsung browser.
+* Transition på svg bild "spassar"*
+
+*Verkar vara en bugg i de flesta browsers men är ett känt problem. 
 ***
 ### 20/12-2018
+
 Fram tills idag har jag skapat grundstrukturen för hemsidan och fokuserat på att få JavaScript delarna att fungera. Jag använder JavaScriptet för att få en sidmeny att visas/döljas, för att få en nedräkning till Hjulafton. Jag har även användt JavaScript till att skapa julkalendern genom att använda mig av metoden appendChild för att skapa unika html element. 
 Sedan använder jag mig av Embedded Ruby för att medhjälp av Stasis rendera en färdig sida. Detta med hjälp av Ruby kod och arrays för att underlätta implementeringen av nytt inehåll på sidan.
 
