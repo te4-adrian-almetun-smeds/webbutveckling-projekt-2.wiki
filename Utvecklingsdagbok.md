@@ -1,6 +1,15 @@
 # Welcome to the webbutveckling-projekt-2 wiki!
 ## This wiki will be written in Swedish.
 ***
+### 10/01-2019
+Idag har jag gjort mindre förbättringar men främst agerat support åt andra för att hjälpa dem komma igång med sina projekt. Jag har fortsatt addera mer riktigt inehåll men har fortfarande en hel del kvar att lägga till.
+
+### Nästa gång
+* Fortatt addera mer slutgiltligt inehåll
+* Optimera för tablets
+#### Vad gick fel / problem jag stött på
+*
+***
 ### 05/01-2019
 
 Fram till och med idag har jag förfinat inehållet med fokus på stil och funktion. Dvs jag har gjort en enhetlig stil som ska gå igenom hela webbplatsen. Stilen inehåller mycker blått för att gå bra ihop med bakgrunden. Sedan har vi en hög kontrast med rött och gult för att få specifika element att sticka ut ur mängden. Sedan har jag lagt till animationer på "felmeddelanden" som gör att man får mer visuell feedback när man försöker göra något man inte kan/ska göra.
