@@ -1,6 +1,15 @@
 # Welcome to the webbutveckling-projekt-2 wiki!
 ## This wiki will be written in Swedish.
 ***
+### 17/01-2019
+Idag har jag påbörjat deals sidan men även hjälpt andra med sina problem under tiden jag har funderat på mina egna problem.
+### Nästa gång
+* Laga deals sidan
+* Fylla på med mer inehåll på sidan
+
+### Vad gick fel / problem jag stött på
+* Grid på deals sidan fungerar inte som planerat, en alternativ metod måste användas.
+***
 ### 10/01-2019
 Idag har jag gjort mindre förbättringar men främst agerat support åt andra för att hjälpa dem komma igång med sina projekt. Jag har fortsatt addera mer riktigt inehåll men har fortfarande en hel del kvar att lägga till.
 
