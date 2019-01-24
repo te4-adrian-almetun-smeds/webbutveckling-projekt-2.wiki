@@ -6,7 +6,7 @@ Idag har jag redigerat bilder i Photoshop och lagt in de på sidan.
 ### Nästa gång
 * Skaffa fler bilder och inehåll
 
-### Vad gick fel / problem jag stött på
+#### Vad gick fel / problem jag stött på
 * Photoshop - jag är nybörjare och inte snabb
 ***
 ### 17/01-2019
@@ -32,7 +32,7 @@ Idag har jag gjort mindre förbättringar men främst agerat support åt andra f
 Fram till och med idag har jag förfinat inehållet med fokus på stil och funktion. Dvs jag har gjort en enhetlig stil som ska gå igenom hela webbplatsen. Stilen inehåller mycker blått för att gå bra ihop med bakgrunden. Sedan har vi en hög kontrast med rött och gult för att få specifika element att sticka ut ur mängden. Sedan har jag lagt till animationer på "felmeddelanden" som gör att man får mer visuell feedback när man försöker göra något man inte kan/ska göra.
 Jag har även skapat en loga som ska pryda hemsidan. Och fyllt på med inehåll till fakta sidan och kalendern. Bla med bilder.
 
-### Nästa gång
+#### Nästa gång
 * Fyll på med faktiskt inehåll på sidan inkl bilder som är optimerade.
 * Optimering för tablet.
 #### Vad gick fel / problem jag stött på
