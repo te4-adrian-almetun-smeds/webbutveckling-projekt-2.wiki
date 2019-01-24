@@ -1,6 +1,14 @@
 # Welcome to the webbutveckling-projekt-2 wiki!
 ## This wiki will be written in Swedish.
 ***
+### 24/01-2019
+Idag har jag redigerat bilder i Photoshop och lagt in de på sidan.
+### Nästa gång
+* Skaffa fler bilder och inehåll
+
+### Vad gick fel / problem jag stött på
+* Photoshop - jag är nybörjare och inte snabb
+***
 ### 17/01-2019
 Idag har jag påbörjat deals sidan men även hjälpt andra med sina problem under tiden jag har funderat på mina egna problem.
 ### Nästa gång
