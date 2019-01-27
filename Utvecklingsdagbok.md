@@ -1,27 +1,38 @@
 # Welcome to the webbutveckling-projekt-2 wiki!
 ## This wiki will be written in Swedish.
 ***
+### 27/01-2019
+Idag har jag optimerat bilder i photoshop för att minska mängden data som behöver laddas ned när man öppnar sidan. Sedan har jag lagt in bilderna i hop med respektive inehåll.
+Jag har även gjort mindre optimeringar för hur sidan visas och upplevs på mobile/desktop exempelvis med border-radius och blurr. Sedan har även en ny datastruktur introducerats till de nya sidorna. Med den nya datastrukturen i form av yaml-filer så blir det enklare att lägga in ny data.
+#### Nästa gång
+* Konvertera den gamla datastrukturen med .txt filer till den nya strukturen med .yaml filer
+
+#### Vad gick fel / problem jag stött på
+* Optimering av bilder har delvis gett konstiga resultat.
+
+***
 ### 24/01-2019
 Idag har jag redigerat bilder i Photoshop och lagt in de på sidan.
-### Nästa gång
+#### Nästa gång
 * Skaffa fler bilder och inehåll
 
 #### Vad gick fel / problem jag stött på
 * Photoshop - jag är nybörjare och inte snabb
+
 ***
 ### 17/01-2019
 Idag har jag påbörjat deals sidan men även hjälpt andra med sina problem under tiden jag har funderat på mina egna problem.
-### Nästa gång
+#### Nästa gång
 * Laga deals sidan
 * Fylla på med mer inehåll på sidan
 
-### Vad gick fel / problem jag stött på
+#### Vad gick fel / problem jag stött på
 * Grid på deals sidan fungerar inte som planerat, en alternativ metod måste användas.
 ***
 ### 10/01-2019
 Idag har jag gjort mindre förbättringar men främst agerat support åt andra för att hjälpa dem komma igång med sina projekt. Jag har fortsatt addera mer riktigt inehåll men har fortfarande en hel del kvar att lägga till.
 
-### Nästa gång
+#### Nästa gång
 * Fortatt addera mer slutgiltligt inehåll
 * Optimera för tablets
 #### Vad gick fel / problem jag stött på
